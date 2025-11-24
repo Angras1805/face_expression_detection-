@@ -2,9 +2,9 @@ import os
 import zipfile
 
 # The folder containing your .zip files (matches your screenshot)
-zip_dir = r"/home/harshan/Documents/edl/Face_expression_detection/unzipped/dataset"
+zip_dir = r"C:\Users\Aswin Angras A\OneDrive\Desktop\EDL project\zipped"
 # Where you want to extract them (can be the same folder or a new 'extracted' folder)
-extract_to = r"/home/harshan/Documents/edl/Face_expression_detection/unzipped/dataset_extracted"
+extract_to = r"C:\Users\Aswin Angras A\OneDrive\Desktop\EDL project\Unzipped"
 
 if not os.path.exists(extract_to):
     os.makedirs(extract_to)

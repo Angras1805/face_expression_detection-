@@ -9,7 +9,7 @@ import tensorflow as tf
 MODEL_PATH = "emotion_cnn_7classes.h5" 
 
 # Path to the photo you want to test
-IMAGE_PATH = "/home/harshan/Documents/edl/23BTRCL015/dataset_Face/23BTRCL015-01-SA-01.jpeg"
+IMAGE_PATH = r"C:\Users\Aswin Angras A\OneDrive\Desktop\EDL dataset\Happy\23BTRCL032-01-HA-0.jpeg"
 import numpy as np
 import tensorflow as tf
 

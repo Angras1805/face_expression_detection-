@@ -15,12 +15,12 @@ import matplotlib.pyplot as plt
 # ----------------------------
 # 1. CONFIGURATION
 # ----------------------------
-DATA_DIR = r"/home/harshan/Documents/edl/Face_expression_detection/unzipped/dataset_extracted"
+DATA_DIR = r"C:\Users\Aswin Angras A\OneDrive\Desktop\EDL project\Unzipped"
 IMG_SIZE = 96
 NUM_CLASSES = 7
 BATCH_SIZE = 32
 EPOCHS = 40  # Increased slightly because learning rate is lower
-
+ 
 # ----------------------------
 # 2. LABELS & HELPERS
 # ----------------------------
